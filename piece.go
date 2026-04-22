@@ -4,7 +4,7 @@ var (
 
 )
 
-type piecer interface {
+type piecer(slide bool, jump bool, special bool) interface {
 	name()
 	move()
 }
@@ -12,11 +12,14 @@ type piecer interface {
 type piece struct {
 	moves
 	name string
-	slide bool
-	jump bool
-	
+	symbol string
 }
 
 type moves struct{
 
+}
+
+func pieces(){
+	//empty := piece(piecer(false),"empty","#",false,false)
+	//pawn
 }
